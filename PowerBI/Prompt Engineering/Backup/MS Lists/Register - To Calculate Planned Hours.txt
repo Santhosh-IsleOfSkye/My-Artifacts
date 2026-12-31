@@ -1,0 +1,18 @@
+Calculate the planned working hours for a resource allocation using the following rules:
+
+- Working days: Monday to Friday only
+- Exclude weekends
+- Working hours per day: 8 hours
+- Provide:
+  1. Total business days
+  2. Total planned hours
+  3. A month-wise breakdown of business days
+  4. Result in the format suitable for Microsoft Lists
+
+Project Name: <Project Name>
+Allocation Start Date: <DD-MMM-YYYY>
+Allocation End Date: <DD-MMM-YYYY>
+Allocation %: <100% or other percentage>
+
+
+Also calculate planned hours adjusted for the allocation percentage.

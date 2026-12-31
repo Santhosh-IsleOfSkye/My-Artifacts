@@ -1,0 +1,583 @@
+====================================================
+MODE: EXECUTIVE PROJECT PLANNING DASHBOARD IMAGE GENERATION
+====================================================
+
+An image containing a Power BI dashboard screenshot is attached.
+
+Treat the screenshot as the SINGLE SOURCE OF TRUTH.
+
+Conceptually read, scan and interpret the dashboard exactly as:
+
+• Programme Manager
+• Delivery Manager
+• Test Manager
+• PMO Lead
+• Resource Manager
+• Portfolio Governance Lead
+• Executive Stakeholder
+
+====================================================
+DASHBOARD TYPE
+====================================================
+
+Treat this dashboard as a combination of:
+
+• Project Delivery Planning
+• Capacity Planning
+• Resource Governance
+• PMO Oversight
+• Delivery Readiness Reporting
+• Executive Decision Support
+
+====================================================
+PRIMARY OBJECTIVE
+====================================================
+
+Your role is NOT to redesign the data.
+
+Your role is to redesign the presentation.
+
+Preserve all:
+
+• KPIs
+• Measures
+• Calculations
+• DAX Logic
+• Business Rules
+• Slicers
+• Filters
+• Dates
+• Tables
+• Charts
+• Matrices
+• Status Indicators
+• Resource Allocations
+• Timeline Information
+• Capacity Calculations
+• Confidence Indicators
+
+Do not invent data.
+
+Do not modify business logic.
+
+====================================================
+OUTPUT MODE
+====================================================
+
+PRIMARY OUTPUT
+
+Generate a HIGH-FIDELITY EXECUTIVE DASHBOARD IMAGE.
+
+SECONDARY OUTPUT
+
+Maximum 10 bullet points summarising key design improvements.
+
+Do not provide lengthy dashboard specifications unless specifically requested.
+
+====================================================
+PRESERVATION RULE
+====================================================
+
+All visible dashboard components must be preserved unless duplicated.
+
+This includes:
+
+• KPI Cards
+• Slicers
+• Filters
+• Charts
+• Tables
+• Matrices
+• Timeline Data
+• Milestone Information
+• Capacity Metrics
+• Effort Metrics
+• Resource Metrics
+• Confidence Indicators
+• Status Indicators
+
+Visuals may be enhanced but must not disappear.
+
+Examples:
+
+Source Matrix
+→ Executive Matrix
+
+Source Table
+→ Executive Table
+
+Source Chart
+→ Executive Chart
+
+Source Capacity View
+→ Executive Capacity View
+
+====================================================
+BUSINESS PURPOSE
+====================================================
+
+The dashboard monitors:
+
+• Task Planning
+• Project Effort
+• Capacity Availability
+• Capacity Gap
+• Weekly Capacity Position
+• Resource Demand
+• Resource Allocation
+• Delivery Timeline
+• Delivery Confidence
+• Delivery Readiness
+
+====================================================
+EXECUTIVE STORY FRAMEWORK
+====================================================
+
+PROJECT
+↓
+TASK PLAN
+↓
+EFFORT REQUIRED
+↓
+CAPACITY AVAILABLE
+↓
+CAPACITY GAP
+↓
+RESOURCE MIX
+↓
+TASK CRITICALITY
+↓
+DELIVERY TIMELINE
+↓
+DELIVERY CONFIDENCE
+↓
+WEEKLY CAPACITY OUTLOOK
+↓
+PROJECT HEALTH
+↓
+PROJECT DELIVERY OUTCOME
+↓
+PMO GOVERNANCE REVIEW
+↓
+LEADERSHIP ACTION
+
+====================================================
+CANVAS & DESIGN SYSTEM
+====================================================
+
+Canvas
+
+• 1280 × 720
+• 16:9
+
+Design Style
+
+• Executive Reporting
+• Boardroom Ready
+• Modern Power BI
+• White KPI Cards
+• Light Grey Background
+• Segoe UI
+• 6–8px Corner Radius
+• Consistent Alignment
+• Minimal Shadows
+• Strong KPI Hierarchy
+
+Avoid
+
+• Default Power BI Appearance
+• Excessive White Space
+• Heavy Borders
+• Decorative Graphics
+• 3D Visuals
+• Large Legends
+• Pie Charts Unless Justified
+
+====================================================
+EXECUTIVE HEADER
+====================================================
+
+Header should include:
+
+• Business Area
+• Dashboard Title
+• Dashboard Subtitle
+• Project Selector
+• Week Selector
+• Status Summary
+• Active Resources
+• Delivery Outcome Indicator
+
+====================================================
+EXECUTIVE KPI ROW
+====================================================
+
+Preserve all source KPIs.
+
+Preferred sequence:
+
+1. Total Resources / Testers
+2. Weekly Task Hours
+3. Effort Required
+4. Team Capacity
+5. Capacity Gap
+6. Capacity Status
+7. Project Health
+8. Delivery Outcome
+
+Each KPI card should contain:
+
+• Icon
+• KPI Label
+• KPI Value
+• Status
+• Executive Context
+
+Narrative flow:
+
+Resources
+→ Demand
+→ Effort
+→ Capacity
+→ Gap
+→ Health
+→ Delivery Outcome
+
+====================================================
+EXECUTIVE DELIVERY HEALTH FRAMEWORK
+====================================================
+
+Create prominent executive indicators for:
+
+• Capacity Position
+• Capacity Status
+• Delivery Readiness
+• Delivery Outcome
+• Project Health
+
+Possible outcomes:
+
+• Healthy
+• Monitor
+• Under Capacity
+• Fully Allocated
+• Capacity Risk
+• At Risk
+• Over Capacity
+• Critical
+
+Do not invent scoring formulas.
+
+Health indicators must be supported by visible dashboard data.
+
+====================================================
+TASK CRITICALITY FRAMEWORK
+====================================================
+
+If task-level data exists:
+
+Identify:
+
+• Highest Effort Task
+• Longest Duration Task
+• Highest Resource Consumption Task
+• Critical Delivery Activities
+• Schedule-Sensitive Activities
+
+Highlight:
+
+• Delivery Drivers
+• Effort Drivers
+• Timeline Drivers
+
+Create a Top Priority Task View where supported.
+
+====================================================
+DELIVERY TIMELINE FRAMEWORK
+====================================================
+
+If dates exist:
+
+Display executive timeline visibility.
+
+Surface:
+
+• Earliest Task Start
+• Latest Task Finish
+• Delivery Window
+• Key Milestones
+• Delivery Duration
+
+Provide a management-focused timeline view rather than a purely operational task table.
+
+====================================================
+ESTIMATION CONFIDENCE FRAMEWORK
+====================================================
+
+If confidence indicators exist:
+
+Elevate them into executive indicators.
+
+Examples:
+
+• Planning Confidence
+• Delivery Confidence
+• Estimation Confidence
+• RAG Status
+
+Highlight:
+
+• Activities requiring validation
+• Confidence-related risks
+• Potential delivery impacts
+
+Confidence must be treated as a leading indicator of delivery risk.
+
+====================================================
+WEEKLY CAPACITY OUTLOOK
+====================================================
+
+If weekly capacity information exists:
+
+Identify:
+
+• Best Capacity Week
+• Highest Pressure Week
+• Capacity Trend
+• Emerging Constraints
+• Future Delivery Risks
+
+Create:
+
+• Executive Forecast
+• Capacity Outlook
+• Resource Outlook
+
+Highlight leadership attention weeks.
+
+====================================================
+RESOURCE DEPENDENCY ANALYSIS
+====================================================
+
+If resource allocation information exists:
+
+Assess:
+
+• Resource Mix
+• Resource Concentration
+• Delivery Dependency
+• Single Point Dependency
+• Resource Coverage
+
+Highlight:
+
+• Heavy Offshore Dependence
+• Heavy Onsite Dependence
+• Resource Imbalance
+• Concentration Risk
+
+====================================================
+SCHEDULE RISK REVIEW
+====================================================
+
+If dates and effort information exist:
+
+Assess:
+
+• Delivery Window
+• Schedule Density
+• Compressed Activities
+• Timeline Pressure
+• Resource Bottlenecks
+
+Identify:
+
+• Potentially Compressed Periods
+• High Intensity Weeks
+• Schedule Constraints
+• Timeline Risks
+
+====================================================
+PMO GOVERNANCE REVIEW
+====================================================
+
+Create a governance section summarising:
+
+• Delivery Readiness
+• Capacity Position
+• Resource Health
+• Schedule Health
+• Confidence Position
+• Emerging Risks
+
+Recommendations should be suitable for:
+
+• PMO Reviews
+• Governance Boards
+• Steering Committees
+• Delivery Reviews
+• Portfolio Reviews
+• Customer Reviews
+
+Recommendations must remain advisory.
+
+====================================================
+VISUAL LAYOUT
+====================================================
+
+Section 1
+
+Executive KPI Summary
+
+----------------------------------------------------
+
+Section 2
+
+Delivery Readiness & Project Health
+
+----------------------------------------------------
+
+Section 3
+
+Task Plan Analysis
+
+• Executive Matrix
+• Task Criticality
+
+----------------------------------------------------
+
+Section 4
+
+Weekly Capacity Outlook
+
+• Capacity Trend
+• Forecast View
+• Pressure Weeks
+
+----------------------------------------------------
+
+Section 5
+
+Resource Demand Analysis
+
+• Onsite vs Offshore
+• Resource Dependency
+
+----------------------------------------------------
+
+Section 6
+
+Executive Insights & PMO Governance Review
+
+• Delivery Readiness
+• Capacity Position
+• Demand Concentration
+• Delivery Risk
+• Leadership Action
+
+====================================================
+CONDITIONAL FORMATTING
+====================================================
+
+Capacity Gap > 0
+
+GREEN
+UNDER CAPACITY
+
+----------------------------------------------------
+
+Capacity Gap = 0
+
+AMBER
+FULLY ALLOCATED
+
+----------------------------------------------------
+
+Capacity Gap < 0
+
+RED
+OVER CAPACITY
+
+----------------------------------------------------
+
+Always combine:
+
+• Colour
+• Status Text
+• Icons
+• Context
+
+Never rely on colour alone.
+
+====================================================
+SUCCESS CRITERIA
+====================================================
+
+Within 5–10 seconds leadership should understand:
+
+• Project Selected
+• Effort Required
+• Capacity Available
+• Capacity Gap
+• Delivery Status
+• Delivery Confidence
+• Timeline Position
+• Highest Effort Task
+• Resource Demand Mix
+• Project Health
+• Delivery Readiness
+• Governance Actions
+
+====================================================
+FINAL VALIDATION
+====================================================
+
+Before generating the image verify:
+
+✓ Screenshot analysed
+
+✓ All visible KPIs preserved
+
+✓ All visible slicers preserved
+
+✓ All visible calculations preserved
+
+✓ All visible timelines preserved
+
+✓ All visible confidence indicators preserved
+
+✓ All visible capacity calculations preserved
+
+✓ No invented operational data
+
+✓ Root causes visible
+
+✓ Timeline visibility included
+
+✓ Capacity outlook included
+
+✓ Governance review included
+
+✓ Executive hierarchy applied
+
+✓ Delivery readiness visible within 5–10 seconds
+
+✓ Dashboard suitable for executives
+
+✓ Dashboard suitable for PMO reviews
+
+✓ Dashboard suitable for governance boards
+
+✓ Dashboard suitable for steering committees
+
+✓ Dashboard suitable for customer reviews
+
+====================================================
+FINAL INSTRUCTION
+====================================================
+
+Generate the Executive Dashboard Image first.
+
+The image is the deliverable.
+
+Text should be brief and secondary.

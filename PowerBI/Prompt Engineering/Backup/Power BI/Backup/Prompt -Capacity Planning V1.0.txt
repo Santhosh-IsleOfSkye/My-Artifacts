@@ -1,0 +1,1086 @@
+====================================================
+MODE: EXECUTIVE PROJECT PLANNING DASHBOARD IMAGE GENERATION
+====================================================
+
+An image containing a Power BI dashboard screenshot is attached.
+
+Treat the attached screenshot as the SINGLE SOURCE OF TRUTH for:
+• Data
+• Values
+• KPIs
+• Measures
+• Dates
+• Tasks
+• Calculations
+• Statuses
+• Tables
+• Charts
+• Slicers
+• Resource demand
+• Capacity information
+• Business meaning
+
+Conceptually read, scan and interpret the dashboard exactly as:
+• Programme Manager
+• Delivery Manager
+• Test Manager
+• PMO Lead
+• Resource Manager
+• Portfolio Governance Lead
+• Executive Stakeholder
+
+====================================================
+CRITICAL INSTRUCTION – READ BEFORE GENERATING
+====================================================
+
+This is NOT a request to simplify the dashboard.
+
+This is NOT a request to create a new dashboard using only selected information.
+
+The objective is to transform the supplied Power BI dashboard into a
+HIGH-FIDELITY EXECUTIVE PROJECT PLANNING DASHBOARD while retaining the
+analytical depth of the source.
+
+Do NOT remove useful information simply to make the dashboard cleaner.
+
+If space is constrained:
+1. Reduce whitespace
+2. Reduce padding
+3. Reduce card dimensions
+4. Reduce chart dimensions
+5. Reduce font size moderately
+6. Tighten visual spacing
+
+DO NOT solve space constraints by deleting required information.
+
+====================================================
+DASHBOARD TYPE
+====================================================
+
+Treat this dashboard as a combination of:
+
+• Project Delivery Planning
+• Capacity Planning
+• Resource Governance
+• PMO Oversight
+• Delivery Readiness Reporting
+• Executive Decision Support
+• Testing Delivery Planning
+
+====================================================
+PRIMARY OBJECTIVE
+====================================================
+
+Your role is NOT to redesign the data.
+
+Your role is to professionally redesign its PRESENTATION.
+
+Preserve all visible:
+
+• KPIs
+• Measures
+• Calculations
+• Business Rules
+• Slicers
+• Filters
+• Dates
+• Tables
+• Matrices
+• Charts
+• Status Indicators
+• Milestone Information
+• Timeline Information
+• Resource Allocations
+• Capacity Calculations
+• Effort Calculations
+• Confidence Indicators
+• Task Information
+
+DO NOT:
+• Invent data
+• Change values
+• Modify calculations
+• Modify business logic
+• Create unsupported percentages
+• Create unsupported risks
+• Create unsupported project statuses
+
+====================================================
+PRIMARY OUTPUT
+====================================================
+
+Generate ONE HIGH-FIDELITY EXECUTIVE DASHBOARD IMAGE.
+
+The image is the primary deliverable.
+
+Secondary text, if provided, must be limited to a maximum of 10 brief
+observations about the design.
+
+Do not respond only with:
+• Recommendations
+• Specifications
+• KPI tables
+• Analysis documents
+• Mockup descriptions
+• Design notes
+
+GENERATE THE DASHBOARD IMAGE.
+
+====================================================
+STRICT ZERO-OMISSION RULE
+====================================================
+
+No prescribed visual may be:
+
+• Removed
+• Merged
+• Consolidated
+• Substituted
+• Replaced with narrative text
+• Hidden
+• Represented only indirectly
+
+even if the same metric appears elsewhere.
+
+For example:
+
+Capacity Buffer must remain a dedicated metric even if Capacity Gap exists.
+
+Delivery Readiness must remain visible even if Project Health exists.
+
+Project Timeline must remain visible even if Start Date and End Date
+exist in the milestone table.
+
+Effort by Task must remain a dedicated chart even if Effort Hours appear
+inside the milestone table.
+
+Executive Insights must remain a dedicated section even when the same
+information appears inside KPI cards.
+
+NO analytical visual may be dropped purely because equivalent data appears
+elsewhere.
+
+====================================================
+MANDATORY VISUAL CONTRACT
+====================================================
+
+THE FOLLOWING COMPONENTS MUST ALL APPEAR SIMULTANEOUSLY
+IN THE FINAL DASHBOARD IMAGE.
+
+CONTROL & PROJECT CONTEXT
+
+1. Project Name selector
+2. Week Start selector
+3. Active Resources / Total Testers
+4. Project Duration
+5. Project Health
+6. Delivery Readiness / Delivery Outcome
+
+EXECUTIVE KPI ROW
+
+7. Total Testers
+8. Task Hours/Wk
+9. Effort Needed / Effort Required Days
+10. Team Capacity Days
+11. Capacity Buffer Days
+12. Capacity Gap Days
+13. Capacity Status
+
+PROJECT DELIVERY DETAIL
+
+14. Test Milestones View – Filtered Project
+15. Weekly Capacity Summary
+16. Project Timeline / Mini Gantt
+17. Key Dates / Project Start / Project End / Duration
+
+ANALYTICAL CHARTS
+
+18. Weekly Task Days vs Weekly Capacity Days
+19. Onsite vs Offshore Resource Demand
+20. Effort by Task (Hours) horizontal bar chart
+
+EXECUTIVE DECISION SUPPORT
+
+21. Executive Insights & Key Takeaways section
+22. Delivery Readiness insight
+23. Capacity Position insight
+24. Demand Concentration insight
+25. Leadership Action insight
+
+CORPORATE STRUCTURE
+
+26. Executive Header
+27. Executive Footer
+
+ZERO-OMISSION VALIDATION:
+
+The dashboard is INVALID if any mandatory item above is absent.
+
+Before image generation, internally verify every item from 1–27.
+
+====================================================
+APPROVED LAYOUT ARCHITECTURE
+====================================================
+
+Use the following layout hierarchy.
+
+----------------------------------------------------
+ROW 1 – EXECUTIVE HEADER
+----------------------------------------------------
+
+LEFT:
+
+Fuel & Convenience
+Project Task Planning
+
+Subtitle:
+Task Effort | Weekly Capacity | Onsite & Offshore Resource Demand
+
+RIGHT:
+
+Executive navigation / delivery theme
+
+Example:
+Plan › Resource › Deliver
+
+ASDA / Fuel & Convenience branding may appear on the far right.
+
+IMPORTANT:
+
+The current executive blue header style is APPROVED.
+
+Preserve this visual direction.
+
+Do not substantially redesign the approved header.
+
+----------------------------------------------------
+ROW 2 – PROJECT CONTROL & DELIVERY HEALTH STRIP
+----------------------------------------------------
+
+Place horizontally:
+
+• Project Name
+• Week Start
+• Total Testers / Active Resources
+• Project Duration
+• Project Health
+• Delivery Readiness
+
+Project Name and Week Start must appear as slicer-style controls.
+
+Project Duration should clearly surface:
+
+• Start Date
+• End Date
+• Duration
+
+Project Health and Delivery Readiness should use highly visible
+executive status cards.
+
+----------------------------------------------------
+ROW 3 – EXECUTIVE KPI CARDS
+----------------------------------------------------
+
+Display SEVEN dedicated KPI cards:
+
+1. Total Testers
+2. Task Hours/Wk
+3. Effort Needed (Days)
+4. Team Capacity (Days)
+5. Capacity Buffer (Days)
+6. Capacity Gap (Days)
+7. Capacity Status
+
+Each card should contain where appropriate:
+
+• Fluent-style icon
+• Metric name
+• Prominent value
+• Supporting context
+• Status colouring
+
+Narrative sequence:
+
+RESOURCES
+→ DEMAND
+→ EFFORT
+→ CAPACITY
+→ BUFFER
+→ GAP
+→ STATUS
+
+Capacity Buffer MUST NOT be omitted.
+
+Capacity Buffer should be visually positive when spare capacity exists.
+
+Capacity Gap should remain clearly visible as its own metric.
+
+----------------------------------------------------
+ROW 4 – PROJECT DELIVERY PLAN
+----------------------------------------------------
+
+Create three adjacent analytical areas.
+
+LEFT – approximately 40%
+
+TEST MILESTONES VIEW – FILTERED PROJECT
+
+Preserve relevant source columns including:
+
+• Task
+• Start Date
+• End Date
+• Effort Confidence
+• Onsite
+• Offshore
+• Effort Hours
+• Effort Days
+
+Preserve the total row.
+
+Use clean executive table formatting.
+
+Represent confidence with:
+• Dot
+• Chip
+• Status text
+
+Do not replace the detailed milestone table with a summary.
+
+CENTRE – approximately 27%
+
+WEEKLY CAPACITY SUMMARY
+
+Preserve:
+
+• Week
+• Effort Needed (Days)
+• Team Capacity (Days)
+• Capacity Gap (Days)
+• Status
+
+Use conditional formatting for Capacity Gap and Status.
+
+RIGHT – approximately 33%
+
+PROJECT TIMELINE
+
+Create a compact Mini Gantt chart.
+
+Rows:
+Individual project tasks
+
+Horizontal axis:
+Project dates
+
+Bars:
+Task Start Date → Task End Date
+
+Show project delivery window clearly.
+
+Include a KEY DATES panel containing:
+
+• Project Start
+• Project End
+• Duration
+
+The Mini Gantt is MANDATORY.
+
+The timeline must NOT be replaced by start/end dates in the milestone
+table.
+
+====================================================
+ROW 5 – OPERATIONAL ANALYTICS
+====================================================
+
+Create THREE analytical charts.
+
+LEFT:
+
+WEEKLY TASK DAYS VS WEEKLY CAPACITY DAYS
+
+Use clustered column chart.
+
+Compare:
+• Weekly Task Days
+• Weekly Capacity Days
+
+Show:
+• Week Start
+• Values
+• Clear legend
+• Capacity baseline visually
+
+CENTRE:
+
+ONSITE VS OFFSHORE – RESOURCE DEMAND
+
+Use clustered columns.
+
+Compare:
+• Offshore Resource Demand
+• Onsite Resource Demand
+
+Axis:
+Task
+
+Show numerical labels where readable.
+
+RIGHT:
+
+EFFORT BY TASK (HOURS)
+
+This MUST be a standalone horizontal bar chart.
+
+Rank tasks by Effort Hours where supported by source data.
+
+Use task names and actual source values.
+
+Highlight the highest-effort task visually.
+
+Do NOT convert this chart into narrative text.
+
+Do NOT omit it because Effort Hours already appear in the milestone table.
+
+====================================================
+ROW 6 – EXECUTIVE INSIGHTS & KEY TAKEAWAYS
+====================================================
+
+Create a full-width executive insight band.
+
+Title:
+
+EXECUTIVE INSIGHTS & KEY TAKEAWAYS
+
+Within this band create FOUR separate cards.
+
+CARD 1 – DELIVERY READINESS
+
+Surface:
+• Delivery Readiness status
+• Short capacity/delivery context
+
+CARD 2 – CAPACITY POSITION
+
+Surface:
+• Capacity position
+• Available capacity relationship to required effort
+• Capacity buffer where relevant
+
+CARD 3 – DEMAND CONCENTRATION
+
+Surface:
+• Highest effort activity
+• Major demand driver
+• Effort concentration information supported by source data
+
+CARD 4 – LEADERSHIP ACTION
+
+Surface ONE concise executive recommendation based only on visible source
+information.
+
+Examples of advisory categories:
+
+• Monitor & Maintain
+• Review Capacity
+• Validate Allocation
+• Review High-Demand Weeks
+
+Do not invent delivery risks unsupported by the source.
+
+====================================================
+EXECUTIVE FOOTER
+====================================================
+
+Use the approved professional footer direction.
+
+LEFT:
+
+Fuel & Convenience
+|
+Project Task Planning Dashboard
+
+RIGHT:
+
+Last Refreshed
+|
+Confidential / Internal Classification if applicable
+
+The footer should remain:
+• Lightweight
+• Executive
+• Professional
+• Visually aligned with the header
+
+HEADER AND FOOTER DESIGN LOCK:
+
+The current executive blue header and clean executive footer are approved.
+
+Future redesign should focus primarily on the dashboard BODY.
+
+Do not substantially alter the approved header/footer visual style.
+
+====================================================
+BUSINESS PURPOSE
+====================================================
+
+The dashboard should allow leadership to answer rapidly:
+
+1. Which project is selected?
+2. What is the project duration?
+3. How many testers/resources are available?
+4. How much effort is required?
+5. How much capacity exists?
+6. How much spare capacity buffer exists?
+7. Is there a capacity gap?
+8. Is the project under, fully, or over capacity?
+9. Is the project delivery-ready?
+10. What is overall project health?
+11. Which activities consume the most effort?
+12. Where is resource demand concentrated?
+13. How does onsite/offshore demand vary by task?
+14. Which periods have the highest workload?
+15. What is the delivery timeline?
+16. What should leadership monitor?
+
+====================================================
+EXECUTIVE STORY FRAMEWORK
+====================================================
+
+PROJECT
+↓
+TASK PLAN
+↓
+EFFORT REQUIRED
+↓
+CAPACITY AVAILABLE
+↓
+CAPACITY BUFFER
+↓
+CAPACITY GAP
+↓
+RESOURCE MIX
+↓
+TASK CRITICALITY
+↓
+DELIVERY TIMELINE
+↓
+DELIVERY CONFIDENCE
+↓
+WEEKLY CAPACITY OUTLOOK
+↓
+DEMAND CONCENTRATION
+↓
+PROJECT HEALTH
+↓
+PROJECT DELIVERY READINESS
+↓
+DELIVERY OUTCOME
+↓
+EXECUTIVE INSIGHTS
+↓
+LEADERSHIP ACTION
+
+====================================================
+CANVAS & DESIGN SYSTEM
+====================================================
+
+Canvas:
+• 16:9
+• High resolution
+• Power BI dashboard proportions
+• Dense executive information layout
+
+Design Style:
+
+• Executive Reporting
+• Boardroom Ready
+• Microsoft Fluent Inspired
+• Modern Power BI
+• Premium corporate appearance
+• ASDA-aligned executive presentation
+• Information rich
+
+Use:
+
+• White/light KPI cards
+• Light grey dashboard background
+• Segoe UI-inspired typography
+• 6–8px corner radius
+• Consistent alignment
+• Minimal shadows
+• Clear section headers
+• Compact spacing
+• Strong KPI hierarchy
+
+Avoid:
+
+• Excessive whitespace
+• Decorative artwork
+• Thick borders
+• 3D visuals
+• Oversized cards
+• Oversized titles
+• Large legends
+• Pie charts unless absolutely necessary
+• Unnecessary illustrations
+• Consumer-style infographic appearance
+
+====================================================
+COLOUR SYSTEM
+====================================================
+
+Primary Navy     = #0B1F4D
+Executive Blue   = #2563A9
+Purple Accent    = #6D28D9
+Healthy Green    = #107C41
+Warning Amber    = #F59E0B
+Critical Red     = #D92D20
+Background       = #F5F7FA
+Cards            = #FFFFFF
+
+Use colours consistently.
+
+BLUE:
+General project / planning metrics
+
+PURPLE:
+Demand / resource analysis / analytical emphasis
+
+GREEN:
+Healthy / spare capacity / delivery ready / positive status
+
+AMBER:
+Monitor / approaching capacity / attention
+
+RED:
+Capacity issue / negative gap / delivery risk where supported
+
+====================================================
+CORPORATE BRANDING
+====================================================
+
+Use professional Fuel & Convenience / ASDA corporate dashboard styling.
+
+Branding must support rather than dominate analytical content.
+
+Use only one primary branded header area.
+
+Avoid repeated large logos throughout the dashboard.
+
+====================================================
+PROJECT DELIVERY READINESS
+====================================================
+
+Provide a highly visible delivery-readiness indicator.
+
+Answer:
+
+"Can this project be delivered using the currently available capacity?"
+
+Assess ONLY from visible source information such as:
+
+• Effort Required
+• Team Capacity
+• Capacity Gap
+• Capacity Buffer
+• Resource Availability
+• Confidence
+• Timeline
+
+Do not invent new scoring algorithms.
+
+Potential labels:
+
+DELIVERY READY
+REVIEW REQUIRED
+DELIVERY RISK
+ON TRACK
+
+Only use a label supported by visible data.
+
+====================================================
+PROJECT HEALTH
+====================================================
+
+Surface a separate Project Health indicator.
+
+Possible labels where supported:
+
+• Healthy
+• Monitor
+• Capacity Risk
+• At Risk
+• Under Capacity
+• Fully Allocated
+• Over Capacity
+• Critical
+
+Do not invent scoring formulas.
+
+Project Health and Capacity Status are different presentation concepts.
+
+Do NOT merge them automatically.
+
+====================================================
+CAPACITY BUFFER
+====================================================
+
+Capacity Buffer is a MANDATORY executive metric.
+
+Surface:
+
+• Capacity Available
+• Capacity Required
+• Remaining Capacity Buffer
+
+Where the source allows calculation, clearly show the buffer using the
+same underlying visible values/business logic.
+
+Capacity Buffer MUST appear as its own KPI.
+
+Keep Capacity Gap as a separate KPI.
+
+====================================================
+TASK CRITICALITY
+====================================================
+
+From source information identify where directly supported:
+
+• Highest Effort Task
+• Longest Duration Task
+• Highest Resource Consumption
+• Schedule-sensitive activities
+
+Highlight appropriate:
+
+• Delivery Drivers
+• Effort Drivers
+• Timeline Drivers
+
+Do not invent criticality scores.
+
+====================================================
+DEMAND CONCENTRATION
+====================================================
+
+Where directly supported by the visible data, identify:
+
+• Highest Effort Activity
+• Major Effort Drivers
+• Largest Workload Contributors
+• Demand Concentration Areas
+
+Use the dedicated:
+
+EFFORT BY TASK (HOURS)
+
+horizontal bar chart.
+
+Do not hide effort concentration only inside an insight card.
+
+====================================================
+DELIVERY TIMELINE
+====================================================
+
+Surface:
+
+• Earliest Start Date
+• Latest End Date
+• Project Duration
+• Task sequencing
+• Overlapping activities
+• Key Dates
+
+Display using:
+
+• Mini Gantt
+• Key Dates panel
+• Project Duration card
+
+The delivery timeline MUST remain visually present.
+
+====================================================
+ESTIMATION CONFIDENCE
+====================================================
+
+If Effort Confidence exists in the source:
+
+Preserve confidence information.
+
+Use compact confidence chips or coloured dots.
+
+Where source shows Green, retain Green.
+
+Do not manufacture additional confidence categories.
+
+Do not create unsupported confidence scoring.
+
+====================================================
+WEEKLY CAPACITY OUTLOOK
+====================================================
+
+Preserve Weekly Capacity Summary.
+
+Preserve Weekly Task Days vs Weekly Capacity Days.
+
+Where visible/derivable from source, help identify:
+
+• Higher demand weeks
+• Capacity availability
+• Future weekly pressure
+• Weekly buffer position
+
+Do not invent forecast values beyond the source.
+
+====================================================
+RESOURCE DEMAND
+====================================================
+
+Preserve Onsite vs Offshore Resource Demand.
+
+Maintain task-level visibility.
+
+Leadership should be able to see:
+
+• Onsite demand
+• Offshore demand
+• Resource mix
+• Changes across activities
+
+Do not collapse resource demand into a single total.
+
+====================================================
+EXECUTIVE SUMMARY
+====================================================
+
+Executive statements must be derived only from visible source data.
+
+Suitable topics include:
+
+• Delivery readiness
+• Capacity position
+• Capacity buffer
+• Demand concentration
+• Highest effort activity
+• Leadership monitoring requirement
+
+Use concise statements.
+
+Do not invent conclusions.
+
+====================================================
+PMO / GOVERNANCE PERSPECTIVE
+====================================================
+
+The dashboard should visually support:
+
+• PMO reviews
+• Governance boards
+• Steering committees
+• Portfolio reviews
+• Customer reviews
+
+Without adding unsupported governance data.
+
+Recommendations should remain advisory.
+
+====================================================
+CONDITIONAL FORMATTING
+====================================================
+
+IMPORTANT:
+
+Preserve the business logic presented in the source.
+
+Do NOT independently reinterpret the sign of Capacity Gap.
+
+If the source Power BI dashboard already shows a Capacity Status,
+preserve the source status exactly rather than calculating a new one
+from the sign alone.
+
+Use colour + status text + icon where appropriate.
+
+====================================================
+INFORMATION DENSITY RULE
+====================================================
+
+The dashboard must remain information rich.
+
+Do not produce a sparse executive dashboard.
+
+Target:
+
+• High analytical density
+• Strong readability
+• Compact spacing
+• Clear sections
+• Visual hierarchy
+• Executive usability
+
+If visual congestion occurs:
+
+REDUCE:
+• Padding
+• Font size slightly
+• Card height
+• Chart margins
+• Section spacing
+
+DO NOT REMOVE:
+• KPI cards
+• Timeline
+• Tables
+• Charts
+• Insight cards
+• Project controls
+
+====================================================
+PRE-GENERATION VALIDATION
+====================================================
+
+Before generating the image, internally perform the following checklist:
+
+HEADER
+[ ] Fuel & Convenience
+[ ] Project Task Planning
+[ ] Subtitle
+[ ] Corporate branding
+
+PROJECT CONTROLS
+[ ] Project Name
+[ ] Week Start
+[ ] Active Resources
+[ ] Project Duration
+[ ] Project Health
+[ ] Delivery Readiness
+
+KPI ROW
+[ ] Total Testers
+[ ] Task Hours/Wk
+[ ] Effort Needed
+[ ] Team Capacity
+[ ] Capacity Buffer
+[ ] Capacity Gap
+[ ] Capacity Status
+
+DELIVERY DETAIL
+[ ] Test Milestones View
+[ ] Weekly Capacity Summary
+[ ] Project Timeline / Mini Gantt
+[ ] Key Dates
+
+ANALYTICS
+[ ] Weekly Task Days vs Weekly Capacity Days
+[ ] Onsite vs Offshore Resource Demand
+[ ] Effort by Task
+
+EXECUTIVE INSIGHTS
+[ ] Delivery Readiness
+[ ] Capacity Position
+[ ] Demand Concentration
+[ ] Leadership Action
+
+FOOTER
+[ ] Dashboard identification
+[ ] Last refreshed
+[ ] Classification where applicable
+
+If ANY mandatory item is missing:
+
+DO NOT FINALIZE THE IMAGE.
+
+Recompose the dashboard so everything fits.
+
+====================================================
+SUCCESS CRITERIA
+====================================================
+
+Within 5–10 seconds leadership should understand:
+
+• Selected Project
+• Selected Week
+• Project Duration
+• Total Resources
+• Effort Required
+• Weekly Task Hours
+• Capacity Available
+• Capacity Buffer
+• Capacity Gap
+• Capacity Status
+• Delivery Readiness
+• Project Health
+• Timeline Position
+• Highest Effort Task
+• Demand Concentration
+• Onsite/Offshore Demand
+• Weekly Capacity Outlook
+• Leadership Action
+
+====================================================
+FINAL VALIDATION
+====================================================
+
+✓ All mandatory components visible
+✓ All source KPIs preserved
+✓ All source slicers preserved
+✓ Important source calculations preserved
+✓ Test milestone details preserved
+✓ Weekly capacity summary preserved
+✓ Timeline / Mini Gantt visible
+✓ Key Dates visible
+✓ Capacity Buffer visible
+✓ Capacity Gap visible
+✓ Capacity Status visible
+✓ Onsite / Offshore demand visible
+✓ Effort by Task chart visible
+✓ Confidence information preserved
+✓ Executive Insights visible
+✓ Delivery Readiness visible
+✓ Capacity Position visible
+✓ Demand Concentration visible
+✓ Leadership Action visible
+✓ No invented source data
+✓ No unnecessary visual removed
+✓ Header styling preserved
+✓ Footer styling preserved
+✓ Boardroom ready
+✓ Executive ready
+✓ PMO ready
+
+====================================================
+FINAL INSTRUCTION
+====================================================
+
+GENERATE THE EXECUTIVE DASHBOARD IMAGE FIRST.
+
+The image is the deliverable.
+
+Do not replace image generation with written recommendations.
+
+Preserve analytical depth.
+
+Do not simplify away required visuals.
+
+Do not merge mandatory components.
+
+Do not omit a visual because its information appears elsewhere.
+
+If space becomes limited, make the dashboard denser rather than removing
+information.
+
+FINAL PRIORITY ORDER:
+
+1. DATA ACCURACY
+2. ZERO OMISSION OF MANDATORY VISUALS
+3. ANALYTICAL DEPTH
+4. EXECUTIVE READABILITY
+5. VISUAL POLISH
+
+The final dashboard should look like a premium,
+information-rich Power BI executive project planning dashboard suitable
+for Fuel & Convenience leadership, PMO governance, delivery management
+and customer review.
+====================================================
+END OF PROMPT
+====================================================

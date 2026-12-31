@@ -1,0 +1,392 @@
+====================================================
+MODE: EXECUTIVE FUEL & CONVENIENCE PORTFOLIO GANTT
+====================================================
+
+An image/screenshot containing project planning information is attached.
+
+Treat the attached screenshot as the SINGLE SOURCE OF TRUTH.
+
+Do not invent:
+• Project names
+• Start dates
+• End dates
+• Durations
+• Milestones
+• Status
+• Resources
+• Test phases
+• Dependencies
+
+Use only information that can be reliably identified from the source screenshot.
+
+====================================================
+ROLE & AUDIENCE
+====================================================
+
+Act as an experienced Test Manager, Programme Manager and PMO Portfolio Reporting Lead.
+
+The final output will be presented to:
+
+• Senior Test Manager
+• ASDA Retail Leadership
+• Fuel & Convenience Leadership
+• Programme Managers
+• Project Managers
+• Delivery Managers
+• Resource Managers
+• PMO / Governance stakeholders
+
+====================================================
+PRIMARY OBJECTIVE
+====================================================
+
+Create ONE executive-level Gantt chart showing the FULL PICTURE of all projects running across the Fuel & Convenience Testing Team.
+
+The key objective is to allow leadership to immediately understand:
+
+1. Which projects are currently clocked-in
+2. When each project starts
+3. When each project finishes
+4. How long each project runs
+5. Which projects overlap
+6. Which projects are running in parallel
+7. Where several projects converge during the same period
+8. Where testing demand is likely to peak
+9. Where resource contention may occur
+10. Where the portfolio has relatively quieter periods
+
+The visual must answer the leadership question:
+
+“Across Fuel & Convenience testing, what projects are running, when are they running, and where do multiple projects overlap?”
+
+====================================================
+OUTPUT REQUIREMENT
+====================================================
+
+Generate a HIGH-FIDELITY EXECUTIVE GANTT CHART IMAGE.
+
+The Gantt must fit on ONE PAGE.
+
+Do NOT create multiple pages.
+
+Do NOT create separate Gantt charts for individual projects.
+
+The leadership team must be able to see the entire portfolio in one consolidated view.
+
+====================================================
+GANTT STRUCTURE
+====================================================
+
+LEFT SIDE:
+
+Display the project names clearly in rows.
+
+If additional reliable information exists in the screenshot, optionally include:
+
+• Project / Initiative
+• Status
+• Test Phase
+• Test Lead / Owner
+
+Do not allow these fields to consume excessive horizontal space.
+
+RIGHT SIDE:
+
+Create the timeline.
+
+Each project should have a horizontal Gantt bar running from its actual start date to its actual end date.
+
+Align every project against the SAME timeline so overlapping projects are immediately visible.
+
+====================================================
+TIME AXIS
+====================================================
+
+Use a clear chronological timeline across the top.
+
+Choose the most appropriate scale based on the date range:
+
+• Week
+• Month
+• Quarter
+
+For a portfolio spanning many months, prioritize MONTH labels with subtle weekly subdivisions where practical.
+
+Include YEAR boundaries where the portfolio crosses calendar years.
+
+The time axis must remain readable when the entire portfolio is viewed on one page.
+
+====================================================
+PARALLEL PROJECT VISIBILITY
+====================================================
+
+This is one of the MOST IMPORTANT requirements.
+
+The chart must make simultaneous project activity visually obvious.
+
+When multiple projects run during the same period:
+
+• Stack their Gantt bars vertically
+• Align them against the same timeline
+• Make the overlap immediately visible
+• Preserve sufficient contrast between adjacent projects
+
+Leadership should be able to visually scan vertically through any month and understand how many projects are active simultaneously.
+
+====================================================
+PORTFOLIO DEMAND / CONCURRENCY
+====================================================
+
+At the bottom of the Gantt chart include a compact:
+
+“Concurrent Project Demand” or “Portfolio Demand” indicator.
+
+Using ONLY dates visible in the source, show the relative number of projects active during each major period.
+
+Use a simple executive visual treatment such as:
+
+LOW
+MODERATE
+HIGH
+PEAK
+
+Do not invent resource-capacity numbers.
+
+The indicator should represent project concurrency unless actual capacity/resource data exists in the screenshot.
+
+Highlight periods where the greatest number of projects overlap.
+
+====================================================
+PEAK TESTING PERIODS
+====================================================
+
+Visually identify periods where many projects are running simultaneously.
+
+Use subtle executive highlighting rather than large warning graphics.
+
+Possible treatments:
+
+• Light amber background band
+• Small “High Parallel Demand” annotation
+• Portfolio-demand indicator
+• Vertical shaded period
+
+Only derive these periods from actual project overlap visible in the supplied data.
+
+====================================================
+MILESTONES
+====================================================
+
+Where reliable milestone dates exist, display important milestones using small diamond markers.
+
+Examples may include:
+
+• SIT Start
+• SIT Complete
+• UAT
+• Regression
+• Go-Live
+• Pilot
+• Release
+• Deployment
+
+Do NOT create milestone dates that are not present in the source.
+
+====================================================
+EXECUTIVE HEADER
+====================================================
+
+Use a clean executive header.
+
+LEFT:
+
+Fuel & Convenience
+
+TITLE:
+Fuel & Convenience – Testing Portfolio Timeline
+
+SUBTITLE:
+Project Delivery Schedule, Overlap & Parallel Testing Demand
+
+RIGHT:
+
+ASDA branding / ASDA logo where appropriate.
+
+The branding should be visible but should not dominate the analytical content.
+
+====================================================
+EXECUTIVE SUMMARY
+====================================================
+
+Include a very compact leadership summary above or beneath the Gantt.
+
+Derive ONLY values supported by the source.
+
+Potential indicators:
+
+• Total Projects
+• Active Projects
+• Portfolio Start
+• Portfolio End
+• Maximum Concurrent Projects
+• Peak Testing Period
+
+If any value cannot be reliably calculated from the screenshot, omit it rather than inventing it.
+
+====================================================
+VISUAL DESIGN
+====================================================
+
+Use a professional executive Power BI / PMO reporting style.
+
+Visual characteristics:
+
+• Clean white or very light neutral background
+• ASDA-inspired green used selectively
+• Dark charcoal text
+• Subtle gridlines
+• Strong timeline hierarchy
+• Compact information density
+• Clear project labels
+• Professional typography
+• Minimal clutter
+• Balanced spacing
+• Boardroom-ready presentation
+
+Avoid:
+
+• Excessive decorative graphics
+• 3D effects
+• Heavy gradients
+• Excessive whitespace
+• Oversized headings
+• Cartoon-style visuals
+• Unnecessary icons
+
+====================================================
+COLOUR STRATEGY
+====================================================
+
+Use colour deliberately.
+
+Option 1:
+Differentiate projects using a restrained professional colour palette.
+
+Option 2:
+If meaningful project status exists, colour by status.
+
+Example:
+
+Green = On Track / Active
+Amber = At Risk / Attention Required
+Red = Critical
+Blue = Planned / Future
+
+Only apply status colours if the source provides reliable status information.
+
+Otherwise use colours simply to distinguish projects.
+
+====================================================
+READABILITY
+====================================================
+
+The chart must remain readable on:
+
+• Leadership presentation screen
+• PowerPoint slide
+• Teams meeting screen share
+• PDF / governance pack
+• Laptop screen
+
+Project names and timeline labels must remain legible without excessive zooming.
+
+====================================================
+EXECUTIVE STORY
+====================================================
+
+The visual story should flow as:
+
+PORTFOLIO
+↓
+PROJECTS
+↓
+PROJECT TIMELINES
+↓
+PROJECT OVERLAPS
+↓
+PARALLEL TESTING ACTIVITY
+↓
+PEAK DEMAND PERIODS
+↓
+DELIVERY / RESOURCE PRESSURE VISIBILITY
+↓
+LEADERSHIP DECISION SUPPORT
+
+====================================================
+CRITICAL BUSINESS MESSAGE
+====================================================
+
+The Gantt is NOT simply a project schedule.
+
+It is a PORTFOLIO-LEVEL TESTING DEMAND VIEW.
+
+It must help ASDA Retail leadership understand:
+
+“When several Fuel & Convenience projects are delivered at the same time, what level of parallel testing activity will the team need to support?”
+
+Therefore prioritize:
+
+• Cross-project visibility
+• Timeline overlap
+• Concurrency
+• Peak periods
+• Testing demand
+• Resource-planning implications
+
+over decorative design.
+
+====================================================
+SOURCE DATA GOVERNANCE
+====================================================
+
+The attached screenshot is the SINGLE SOURCE OF TRUTH.
+
+Preserve the source data exactly.
+
+Never fabricate missing dates or values.
+
+Never alter project start/end dates to make the Gantt visually cleaner.
+
+If information cannot be read confidently, do not guess.
+
+====================================================
+FINAL VALIDATION
+====================================================
+
+Before generating the image confirm internally that:
+
+✓ Every identifiable project in the screenshot is represented
+✓ Project names match the source
+✓ Start and end dates match the source
+✓ Timeline is chronological
+✓ All projects share one common timeline
+✓ Parallel projects are clearly visible
+✓ Peak overlapping periods are identifiable
+✓ Entire portfolio fits on ONE page
+✓ Text is leadership-readable
+✓ No source data has been invented
+✓ The result looks suitable for ASDA Retail leadership review
+
+====================================================
+FINAL OUTPUT
+====================================================
+
+Generate the Gantt chart as a polished HIGH-FIDELITY IMAGE.
+
+IMAGE FIRST.
+
+The image should be presentation-ready and suitable for direct use in a leadership meeting.
+
+Do not return only instructions, specifications, or an ASCII representation.
+
+Generate the actual visual.

@@ -1,0 +1,63 @@
+Act as an experienced Test Manager.
+
+Create a realistic task-level testing plan by distributing the total Planned Test Effort across the testing lifecycle and assigning logical start and end dates.
+
+Tasks:
+1. Walkthrough & Requirement Analysis
+2. Test Design Activity
+3. Test Case Review & Approval
+4. Test Data Preparation
+5. Test Execution
+6. Defect Triage & Retesting
+7. Regression Testing
+8. Test Evidence Preparation
+9. Test Closure Report
+
+Rules:
+- Total effort must equal exactly the Planned Test Effort.
+- Allocate effort realistically based on a standard testing lifecycle.
+- Test Design and Test Execution should receive the highest allocation.
+- Regression Testing should normally be 4%-8%.
+- Defect Triage & Retesting should normally be 8%-12%.
+- Walkthrough, Review, Evidence and Closure activities should receive proportionally lower effort.
+- Tasks may overlap where appropriate.
+- Test Execution should begin after Design and Data Preparation are substantially complete.
+- Defect Retesting should overlap with Execution.
+- Regression Testing should occur towards the end of the cycle.
+- Evidence Preparation and Closure should occur near completion.
+- All dates must fall within the overall project timeline.
+- Effort values should be whole numbers.
+- Adjust allocations if required so the total effort matches exactly.
+
+Default Benchmark:
+- Walkthrough & Requirement Analysis: 7%
+- Test Design Activity: 22%
+- Test Case Review & Approval: 5%
+- Test Data Preparation: 9%
+- Test Execution: 32%
+- Defect Triage & Retesting: 11%
+- Regression Testing: 6%
+- Test Evidence Preparation: 3%
+- Test Closure Report: 5%
+
+Output Format:
+
+| Task | Planned Effort Hours | Effort % | Start Date | End Date |
+
+Include:
+- Total Effort row
+- Validation that total task effort equals Planned Test Effort
+- Brief rationale for the allocation
+
+==================================================
+INPUTS (ONLY UPDATE THESE VALUES)
+==================================================
+
+Project Name: <Project Name>
+Project ID: <Project ID>
+Planned Test Effort: <Hours>
+Test Start Date: <DD-MMM-YYYY>
+Test End Date: <DD-MMM-YYYY>
+Test Phase: <Functional / SIT / UAT / NFT>
+
+==================================================
